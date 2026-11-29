@@ -1,0 +1,11 @@
+# Kept on this machine only, never committed
+build/banned-words.local.txt
+build/mvp.source.html
+.staticrypt.json
+build/check_mvp.js
+build/capture_screens.js
+build/record_walkthrough.js
+RUN.md
+screen-specs.md
+design/*.png
+design/*.mp4
